@@ -5,7 +5,7 @@
 **中文 AI 工具与资源精选大全 | 持续更新**
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![GitHub stars](https://img.shields.io/github/stars/YOUR_USERNAME/awesome-ai-tools-zh?style=social)
+![GitHub stars](https://img.shields.io/github/stars/EA-Studio-SHARK/awesome-ai-tools-zh?style=social)
 ![Last Updated](https://img.shields.io/badge/最后更新-2026--05-brightgreen)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)
 
@@ -14,6 +14,8 @@
 > 每周更新 · 欢迎 Star ⭐ 和 PR 贡献
 
 [🤖 Agent](#-ai-agent-框架与工具) · [💬 对话助手](#-对话与助手) · [💻 编程开发](#-编程开发) · [📝 写作创作](#-写作与内容创作) · [🎨 图像设计](#-图像与设计) · [🎬 视频音频](#-视频与音频) · [🔍 搜索研究](#-搜索与研究) · [🇨🇳 国产工具](#-国产模型与工具) · [📚 学习资源](#-学习资源)
+
+**🔗 同系列项目：** [🔌 awesome-mcp-zh](https://github.com/EA-Studio-SHARK/awesome-mcp-zh) · [🏠 local-ai-china](https://github.com/EA-Studio-SHARK/local-ai-china)
 
 </div>
 
@@ -322,6 +324,6 @@
 
 **如果觉得有用，请点个 Star ⭐ 让更多人发现这个列表！**
 
-[![Star History Chart](https://api.star-history.com/svg?repos=YOUR_USERNAME/awesome-ai-tools-zh&type=Date)](https://star-history.com/#YOUR_USERNAME/awesome-ai-tools-zh&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=EA-Studio-SHARK/awesome-ai-tools-zh,EA-Studio-SHARK/awesome-mcp-zh,EA-Studio-SHARK/local-ai-china&type=Date)](https://star-history.com/#EA-Studio-SHARK/awesome-ai-tools-zh&EA-Studio-SHARK/awesome-mcp-zh&EA-Studio-SHARK/local-ai-china&Date)
 
 </div>
