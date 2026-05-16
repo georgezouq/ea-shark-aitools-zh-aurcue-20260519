@@ -314,7 +314,7 @@
 
 - 💼 **AI 开发合作**：如需定制 Agent、AI 工具开发，欢迎联系
 - 📖 **AI 教程课程**：持续输出 Agent 开发实战内容
-- 🐦 **关注动态**：[Twitter/X]() · [微信公众号]()
+- � **Telegram**：[@MORGAN](https://t.me/MORGAN)
 
 ---
 
