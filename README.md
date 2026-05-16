@@ -13,6 +13,8 @@
 > 面向开发者 & 普通用户，特别聚焦 **AI Agent** 方向  
 > 每周更新 · 欢迎 Star ⭐ 和 PR 贡献
 
+**⭐ 如果觉得有用，请给个 Star！你的支持是持续更新的动力**
+
 [🤖 Agent](#-ai-agent-框架与工具) · [💬 对话助手](#-对话与助手) · [💻 编程开发](#-编程开发) · [📝 写作创作](#-写作与内容创作) · [🎨 图像设计](#-图像与设计) · [🎬 视频音频](#-视频与音频) · [🔍 搜索研究](#-搜索与研究) · [🇨🇳 国产工具](#-国产模型与工具) · [📚 学习资源](#-学习资源)
 
 **🔗 同系列项目：** [🔌 awesome-mcp-zh](https://github.com/EA-Studio-SHARK/awesome-mcp-zh) · [🏠 local-ai-china](https://github.com/EA-Studio-SHARK/local-ai-china)
@@ -322,7 +324,7 @@
 
 <div align="center">
 
-**如果觉得有用，请点个 Star ⭐ 让更多人发现这个列表！**
+**⭐ 如果觉得有用，请给个 Star！你的支持是持续更新的动力**
 
 [![Star History Chart](https://api.star-history.com/svg?repos=EA-Studio-SHARK/awesome-ai-tools-zh,EA-Studio-SHARK/awesome-mcp-zh,EA-Studio-SHARK/local-ai-china&type=Date)](https://star-history.com/#EA-Studio-SHARK/awesome-ai-tools-zh&EA-Studio-SHARK/awesome-mcp-zh&EA-Studio-SHARK/local-ai-china&Date)
 
