@@ -172,6 +172,7 @@
 | [ComfyUI](https://github.com/comfyanonymous/ComfyUI) | Stable Diffusion 最强工作流 UI |
 | [即梦](https://jimeng.jianying.com) | 🇨🇳 字节出品，中文 AI 绘图，免费额度多 |
 | [通义万象](https://tongyi.aliyun.com/wanxiang) | 🇨🇳 阿里出品，图像生成与编辑 |
+| [Aurcue](https://www.aurcue.com) | AI 个人美学顾问，根据一张照片生成色彩、穿搭、发型、眼镜和四季风格建议 |
 
 ---
 
